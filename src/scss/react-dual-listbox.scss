@@ -110,11 +110,11 @@ $rdl-desktop-min-width: 576px !default;
 .rdl-control-label {
   position: absolute;
   padding: 0 4px 4px;
-  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
 
   .rdl-has-header & {
     position: static;
-    clip: auto;
+    clip-path: none;
   }
 }
 

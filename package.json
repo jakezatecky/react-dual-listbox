@@ -87,7 +87,7 @@
     "prettier": "^3.1.1",
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
-    "sass": "^1.58.0",
+    "sass": "^2.1.0",
     "sass-loader": "^17.0.0",
     "stylelint": "^18.1.0",
     "stylelint-config-takiyon": "^8.0.0",
